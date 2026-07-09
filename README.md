@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi 👋, I'm Rakesh Kumar Mandal
 
-<!--
-**rakeshmandal-dev/rakeshmandal-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech Computer Science & Engineering Student
+- 🤖 Currently learning AI Tools
+- 💻 Exploring Web Development
+- 🚀 Aspiring Software Engineer
+- 📍 Ghaziabad, Uttar Pradesh, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence Tools
+- Prompt Engineering
+- Web Development Basics
+
+---
+
+## 🚀 My First Project
+
+### Advocate Website
+
+An AI-assisted advocate website created as part of my learning journey.
+
+🔗 Website:
+https://advocate-kanchan-mandal.lovable.app
+
+---
+
+## 🎯 Goals (2026–2030)
+
+- Learn C Programming
+- Learn Python
+- Master Data Structures & Algorithms
+- Build Real-World Projects
+- Get Internships
+- Become a Software Engineer
+
+---
+
+## 📫 Connect with Me
+
+GitHub:
+https://github.com/rakeshmandal-dev
+
+LinkedIn:
+(Coming Soon)
