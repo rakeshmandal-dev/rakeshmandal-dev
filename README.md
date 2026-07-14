@@ -46,4 +46,7 @@ GitHub:
 https://github.com/rakeshmandal-dev
 
 LinkedIn:
-(Coming Soon)
+www.linkedin.com/in/
+rakeshmandal-dev
+Vanity URL name
+
